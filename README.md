@@ -1,3 +1,6 @@
+Nama: Bintang Daneswara
+NIM: 24/541599/TK/60084
+
 # Lab 12 — Data Pipeline Automation
 
 In **Practice 10** you wrote one Python script that did everything:
